@@ -61,6 +61,10 @@ Background image search uses [Openverse](https://openverse.org). Demo images com
 
 Vaihda is built on [Electron](https://www.electronjs.org), [Chromium](https://www.chromium.org), [Node.js](https://nodejs.org) and [Koffi](https://koffi.dev). Their full licenses are included in the app (`licenses.html`).
 
+## Official downloads only
+
+⚠️ Vaihda is only shared on [GitHub (donde94)](https://github.com/donde94/Vaihda-desktop/releases) and [korentointeractive.com](https://www.korentointeractive.com/software/#vaihda). Copies found anywhere else were not uploaded by me and may be modified or unsafe.
+
 ---
 
 © Korento Interactive Finland · [korentointeractive.com](https://www.korentointeractive.com)
