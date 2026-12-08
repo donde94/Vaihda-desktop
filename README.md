@@ -4,6 +4,10 @@
 
 Free. No account. No ads.
 
+### ⬇ [Download setup.exe](https://github.com/donde94/Vaihda-desktop/releases/download/v1.0.1/Vaihda-setup-v1.0.1.exe) (118 MB) · [Download .zip](https://github.com/donde94/Vaihda-desktop/releases/download/v1.0.1/Vaihda-v1.0.1.zip) (154 MB)
+
+<sub>Windows 10/11 · v1.0.1 · the .zip is portable, no install needed</sub>
+
 ![Vaihda workspace](https://raw.githubusercontent.com/donde94/donde94/main/vaihda-workspace.webp)
 
 ![Vaihda radio & ambience](https://raw.githubusercontent.com/donde94/donde94/main/vaihda-music.webp)
