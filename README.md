@@ -8,6 +8,8 @@ Free. No account. No ads.
 
 ![Vaihda radio & ambience](https://raw.githubusercontent.com/donde94/donde94/main/vaihda-music.webp)
 
+![A clean desk with the shortcuts panel](images/vaihda-empty-desk.png)
+
 👉 **Download and more projects: [korentointeractive.com](https://www.korentointeractive.com)**
 (Also check out my game **Carmina Mortis** there.)
 
