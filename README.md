@@ -36,7 +36,7 @@ Vaihda is a free beta and the installer isn't code-signed (signing certificates 
 
 Requires Windows 10 or 11 (64-bit).
 
-A short video of Vaihda in action (`vaihda-mainos.mp4`) is also attached to the release.
+▶️ **[Watch Vaihda in action on YouTube](https://www.youtube.com/watch?v=rZKb-J5HydU)**
 
 ## Feedback
 
