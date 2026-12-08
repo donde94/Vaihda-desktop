@@ -63,7 +63,7 @@ Vaihda is built on [Electron](https://www.electronjs.org), [Chromium](https://ww
 
 ## Official downloads only
 
-⚠️ Vaihda is only shared on [GitHub (donde94)](https://github.com/donde94/Vaihda-desktop/releases) and [korentointeractive.com](https://www.korentointeractive.com/software/#vaihda). Copies found anywhere else were not uploaded by me and may be modified or unsafe.
+⚠️ Vaihda is only shared on [GitHub (donde94)](https://github.com/donde94/Vaihda-desktop/releases) and [korentointeractive.com](https://www.korentointeractive.com/software/#vaihda). Copies found anywhere else were not uploaded by me.
 
 ---
 
