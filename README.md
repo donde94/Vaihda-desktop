@@ -4,9 +4,9 @@
 
 Free. No account. No ads.
 
-### ⬇ [Download setup.exe](https://github.com/donde94/Vaihda-desktop/releases/download/v1.0.1/Vaihda-setup-v1.0.1.exe) (118 MB) · [Download .zip](https://github.com/donde94/Vaihda-desktop/releases/download/v1.0.1/Vaihda-v1.0.1.zip) (154 MB)
+### ⬇ [Download setup.exe](https://github.com/donde94/Vaihda-desktop/releases/download/v1.0.2/Vaihda-setup-v1.0.2.exe) (118 MB) · [Download .zip](https://github.com/donde94/Vaihda-desktop/releases/download/v1.0.2/Vaihda-v1.0.2.zip) (154 MB)
 
-<sub>Windows 10/11 · v1.0.1 · the .zip is portable, no install needed</sub>
+<sub>Windows 10/11 · v1.0.2 · the .zip is portable, no install needed</sub>
 
 ![Vaihda workspace](https://raw.githubusercontent.com/donde94/donde94/main/vaihda-workspace.webp)
 
@@ -30,8 +30,8 @@ Free. No account. No ads.
 
 Get it from the **[latest release](https://github.com/donde94/Vaihda-desktop/releases/latest)** or from [korentointeractive.com](https://www.korentointeractive.com):
 
-- `Vaihda-setup-v1.0.1.exe`: the installer (recommended)
-- `Vaihda-v1.0.1.zip`: the portable version. Unzip it anywhere and run `Vaihda.exe`.
+- `Vaihda-setup-v1.0.2.exe`: the installer (recommended)
+- `Vaihda-v1.0.2.zip`: the portable version. Unzip it anywhere and run `Vaihda.exe`.
 
 ### "Windows protected your PC"?
 
